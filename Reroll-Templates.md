@@ -1,4 +1,3 @@
-# Reroll Templates
 Created by Alyksandrei, for use by the Reroll community. I hope these templates are useful!
 <!-- Editted by Dakkafex/JackyFoxbutt for use in the template builder -->
 

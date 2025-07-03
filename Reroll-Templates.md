@@ -1,6 +1,8 @@
 Created by Alyksandrei, for use by the Reroll community. I hope these templates are useful!
 <!-- Editted by Dakkafex/JackyFoxbutt for use in the template builder -->
 
+Best used along with the [Reroll import docs](https://app.reroll.co/import-documentation/)
+
 **Included Templates:**
 * Backgrounds
 * Classes
